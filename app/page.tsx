@@ -80,7 +80,7 @@ const PRODUCTS: Product[] = [
   { id: 3, name: "Regulador de voltaje 6 tomas 1-74", category: "Reguladores", price: 62.911, description: "", specs: [], image: "/kokyimg/img3.jpeg" },
   { id: 4, name: "Regulador de voltaje unitec", category: "Reguladores", price: 109.552, description: "", specs: [], image: "/kokyimg/img4.jpeg" },
   { id: 5, name: "UPS Interactiva 2500 LED/2000VA UNITEC", category: "UPS Interactiva", price: 611.695, description: "", specs: [], image: "/kokyimg/ups1.jpeg" },
-  { id: 6, name: "UPS Interactiva 2500 LED/2000VA", category: "UPS Interactiva", price: 123.123, description: "", specs: [], image: "/kokyimg/ups2.jpeg" },
+  { id: 6, name: "UPS Interactiva 2500 LED/2000VA", category: "UPS Interactiva", price: 123, description: "", specs: [], image: "/kokyimg/ups2.jpeg" },
   { id: 7, name: "UPS Interactiva 850 LED/600VA UNITEC", category: "UPS Interactiva", price: 207.207, description: "", specs: [], image: "/kokyimg/ups3.jpeg" },
   { id: 8, name: "UPS Interactiva 650 LED /400VA UNITEC", category: "UPS Interactiva", price: 171.387, description: "", specs: [], image: "/kokyimg/ups4.jpeg" },
   { id: 9, name: "UPS interactiva 1200 LED /800VA UNITEC", category: "UPS Interactiva", price: 239.639, description: "", specs: [], image: "/kokyimg/ups5.jpeg" },
@@ -211,7 +211,7 @@ export default function KokiSuministros() {
       cart.map(item => `• ${item.name}\n Cantidad: ${item.quantity}\n Subtotal: $${(item.price * item.quantity).toLocaleString('es-CO')}`).join('\n\n') +
       `\n\n*TOTAL: $${cartTotal.toLocaleString('es-CO')} COP*\n\n` +
       `Por favor envíeme la cotización formal.`;
-    window.open(`https://wa.me/573001234567?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/573163101769?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   useEffect(() => {
