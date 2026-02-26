@@ -75,15 +75,15 @@ interface CartItem extends Product {
 }
 
 const PRODUCTS: Product[] = [
-  { id: 1, name: "Regulador de voltaje u-1.200", category: "Reguladores", price: 66.421, description: "", specs: [], image: "/kokyimg/img1.jpeg" },
-  { id: 2, name: "Regulador de voltaje 2000", category: "Reguladores", price: 106.042, description: "", specs: [], image: "/kokyimg/img2.jpeg" },
-  { id: 3, name: "Regulador de voltaje 6 tomas 1-74", category: "Reguladores", price: 62.911, description: "", specs: [], image: "/kokyimg/img3.jpeg" },
-  { id: 4, name: "Regulador de voltaje unitec", category: "Reguladores", price: 109.552, description: "", specs: [], image: "/kokyimg/img4.jpeg" },
-  { id: 5, name: "UPS Interactiva 2500 LED/2000VA UNITEC", category: "UPS Interactiva", price: 611.695, description: "", specs: [], image: "/kokyimg/ups1.jpeg" },
+  { id: 1, name: "Regulador de voltaje u-1.200", category: "Reguladores", price: 66421, description: "", specs: [], image: "/kokyimg/img1.jpeg" },
+  { id: 2, name: "Regulador de voltaje 2000", category: "Reguladores", price: 106042, description: "", specs: [], image: "/kokyimg/img2.jpeg" },
+  { id: 3, name: "Regulador de voltaje 6 tomas 1-74", category: "Reguladores", price: 62911, description: "", specs: [], image: "/kokyimg/img3.jpeg" },
+  { id: 4, name: "Regulador de voltaje unitec", category: "Reguladores", price: 109552, description: "", specs: [], image: "/kokyimg/img4.jpeg" },
+  { id: 5, name: "UPS Interactiva 2500 LED/2000VA UNITEC", category: "UPS Interactiva", price: 611695, description: "", specs: [], image: "/kokyimg/ups1.jpeg" },
   { id: 6, name: "UPS Interactiva 2500 LED/2000VA", category: "UPS Interactiva", price: 0, description: "", specs: [], image: "/kokyimg/ups2.jpeg" },
-  { id: 7, name: "UPS Interactiva 850 LED/600VA UNITEC", category: "UPS Interactiva", price: 207.207, description: "", specs: [], image: "/kokyimg/ups3.jpeg" },
-  { id: 8, name: "UPS Interactiva 650 LED /400VA UNITEC", category: "UPS Interactiva", price: 171.387, description: "", specs: [], image: "/kokyimg/ups4.jpeg" },
-  { id: 9, name: "UPS interactiva 1200 LED /800VA UNITEC", category: "UPS Interactiva", price: 239.639, description: "", specs: [], image: "/kokyimg/ups5.jpeg" },
+  { id: 7, name: "UPS Interactiva 850 LED/600VA UNITEC", category: "UPS Interactiva", price: 207207, description: "", specs: [], image: "/kokyimg/ups3.jpeg" },
+  { id: 8, name: "UPS Interactiva 650 LED /400VA UNITEC", category: "UPS Interactiva", price: 171387, description: "", specs: [], image: "/kokyimg/ups4.jpeg" },
+  { id: 9, name: "UPS interactiva 1200 LED /800VA UNITEC", category: "UPS Interactiva", price: 239639, description: "", specs: [], image: "/kokyimg/ups5.jpeg" },
   { id: 10, name: "UPS Online torre un 900 3KVA", category: "UPS Online", price: 2432633, description: "", specs: [], image: "/kokyimg/upso1.jpeg" },
   { id: 11, name: "UPS Online torre un 900 2KVA", category: "UPS Online", price: 0, description: "", specs: [], image: "/kokyimg/upso2.jpeg" },
   { id: 12, name: "UPS Online torre un 900c 3KVA", category: "UPS Online", price: 0, description: "", specs: [], image: "/kokyimg/upso3.jpeg" },
@@ -91,65 +91,51 @@ const PRODUCTS: Product[] = [
   { id: 14, name: "UPS Online torre un 900 10KVA", category: "UPS Online", price: 0, description: "", specs: [], image: "/kokyimg/upso5.jpeg" },
   { id: 15, name: "UPS Online torre un 900 6KVA", category: "UPS Online", price: 6246533, description: "", specs: [], image: "/kokyimg/upso6.jpeg" },
   { id: 16, name: "UPS Online trifasica torre 30KVA", category: "UPS Online", price: 26184816, description: "", specs: [], image: "/kokyimg/upso7.jpeg" },
-  { id: 17, name: "Fuente de poder ATX - 750W", category: "Fuentes de Poder", price: 57.105, description: "", specs: [], image: "/kokyimg/fuente1.jpeg" },
-  { id: 18, name: "Fuente de poder negra ATX - 750W", category: "Fuentes de Poder", price: 61.621, description: "", specs: [], image: "/kokyimg/fuente2.jpeg" },
+  { id: 17, name: "Fuente de poder ATX - 750W", category: "Fuentes de Poder", price: 57105, description: "", specs: [], image: "/kokyimg/fuente1.jpeg" },
+  { id: 18, name: "Fuente de poder negra ATX - 750W", category: "Fuentes de Poder", price: 61621, description: "", specs: [], image: "/kokyimg/fuente2.jpeg" },
   { id: 19, name: "Batería LP12-35", category: "Baterías", price: 0, description: "", specs: [], image: "/kokyimg/bat1.jpeg" },
   { id: 20, name: "Batería LP12-9", category: "Baterías", price: 0, description: "", specs: [], image: "/kokyimg/bat2.jpeg" },
   { id: 21, name: "Batería LP12-7.5", category: "Baterías", price: 0, description: "", specs: [], image: "/kokyimg/bat3.jpeg" },
   { id: 22, name: "Batería LP12-18", category: "Baterías", price: 0, description: "", specs: [], image: "/kokyimg/bat4.jpeg" },
-  { id: 23, name: "Batería sellada 4V - 4 AH", category: "Baterías", price: 18.272, description: "", specs: [], image: "/kokyimg2/batuno.jpeg" },
-  { id: 24, name: "Batería sellada 6v - 1,2 AH", category: "Baterías", price: 57.908, description: "", specs: [], image: "/kokyimg2/batdos.jpeg" },
-  { id: 25, name: "Batería sellada 6v - 4 AH", category: "Baterías", price: 26.134, description: "", specs: [], image: "/kokyimg2/battres.jpeg" },
-  { id: 26, name: "Batería sellada 6v-7 AH", category: "Baterías", price: 37.253, description: "", specs: [], image: "/kokyimg2/batcuatro.jpeg" },
-  { id: 27, name: "Batería sellada 6v-12 AH", category: "Baterías", price: 57.908, description: "", specs: [], image: "/kokyimg2/bat5.jpeg" },
-  { id: 28, name: "Batería sellada 12v -2,3 AH", category: "Baterías", price: 48.651, description: "", specs: [], image: "/kokyimg2/bat6.jpeg" },
+  { id: 23, name: "Batería sellada 4V - 4 AH", category: "Baterías", price: 18272, description: "", specs: [], image: "/kokyimg2/batuno.jpeg" },
+  { id: 24, name: "Batería sellada 6v - 1,2 AH", category: "Baterías", price: 57908, description: "", specs: [], image: "/kokyimg2/batdos.jpeg" },
+  { id: 25, name: "Batería sellada 6v - 4 AH", category: "Baterías", price: 26134, description: "", specs: [], image: "/kokyimg2/battres.jpeg" },
+  { id: 26, name: "Batería sellada 6v-7 AH", category: "Baterías", price: 37253, description: "", specs: [], image: "/kokyimg2/batcuatro.jpeg" },
+  { id: 27, name: "Batería sellada 6v-12 AH", category: "Baterías", price: 57908, description: "", specs: [], image: "/kokyimg2/bat5.jpeg" },
+  { id: 28, name: "Batería sellada 12v -2,3 AH", category: "Baterías", price: 48651, description: "", specs: [], image: "/kokyimg2/bat6.jpeg" },
   { id: 29, name: "Batería sellada 12v -4 AH", category: "Baterías", price: 44180, description: "", specs: [], image: "/kokyimg2/bat7.jpeg" },
   { id: 30, name: "Batería sellada 12v - 5 AH", category: "Baterías", price: 56490, description: "", specs: [], image: "/kokyimg2/bat8.jpeg" },
-  { id: 31, name: "Batería sellada 12v-7,5 AH", category: "Baterías", price: 56.522, description: "", specs: [], image: "/kokyimg2/bat9.jpeg" },
-  { id: 32, name: "Batería sellada 12v - 9 AH", category: "Baterías", price: 78.855, description: "", specs: [], image: "/kokyimg2/bat10.jpeg" },
-  { id: 34, name: "Batería sellada 12v - 12 AH", category: "Baterías", price: 109.296, description: "", specs: [], image: "/kokyimg2/bat11.jpeg" },
-  { id: 35, name: "Batería sellada 12v - 18 AH", category: "Baterías", price: 159.213, description: "", specs: [], image: "/kokyimg2/bat12.jpeg" },
-  { id: 36, name: "Batería sellada 12v - 26 AH", category: "Baterías", price: 243.036, description: "", specs: [], image: "/kokyimg2/bat13.jpeg" },
-  { id: 37, name: "Batería sellada 12v - 35 AH", category: "Baterías", price: 295.165, description: "", specs: [], image: "/kokyimg2/bat14.jpeg" },
-  { id: 38, name: "Batería sellada 12v - 40 AH", category: "Baterías", price: 373.476, description: "", specs: [], image: "/kokyimg2/bat15.jpeg" },
-  { id: 39, name: "Batería sellada 12v - 55 AH", category: "Baterías", price: 566.423, description: "", specs: [], image: "/kokyimg2/bat16.jpeg" },
-  { id: 40, name: "Batería sellada 12v - 65 AH", category: "Baterías", price: 607.474, description: "", specs: [], image: "/kokyimg2/bat17.jpeg" },
-  { id: 41, name: "Batería sellada 12v - 80 AH", category: "Baterías", price: 716.921, description: "", specs: [], image: "/kokyimg2/bat18.jpeg" },
-  { id: 42, name: "Batería sellada 12v - 90 AH", category: "Baterías", price: 792.550, description: "", specs: [], image: "/kokyimg2/bat19.jpeg" },
-  { id: 43, name: "Batería sellada 12v - 100 AH", category: "Baterías", price: 819.664, description: "", specs: [], image: "/kokyimg2/bat20.jpeg" },
-  { id: 44, name: "Batería sellada 12v - 120 AH", category: "Baterías", price: 981.920, description: "", specs: [], image: "/kokyimg2/bat21.jpeg" },
+  { id: 31, name: "Batería sellada 12v-7,5 AH", category: "Baterías", price: 56522, description: "", specs: [], image: "/kokyimg2/bat9.jpeg" },
+  { id: 32, name: "Batería sellada 12v - 9 AH", category: "Baterías", price: 78855, description: "", specs: [], image: "/kokyimg2/bat10.jpeg" },
+  { id: 34, name: "Batería sellada 12v - 12 AH", category: "Baterías", price: 109296, description: "", specs: [], image: "/kokyimg2/bat11.jpeg" },
+  { id: 35, name: "Batería sellada 12v - 18 AH", category: "Baterías", price: 159213, description: "", specs: [], image: "/kokyimg2/bat12.jpeg" },
+  { id: 36, name: "Batería sellada 12v - 26 AH", category: "Baterías", price: 243036, description: "", specs: [], image: "/kokyimg2/bat13.jpeg" },
+  { id: 37, name: "Batería sellada 12v - 35 AH", category: "Baterías", price: 295165, description: "", specs: [], image: "/kokyimg2/bat14.jpeg" },
+  { id: 38, name: "Batería sellada 12v - 40 AH", category: "Baterías", price: 373476, description: "", specs: [], image: "/kokyimg2/bat15.jpeg" },
+  { id: 39, name: "Batería sellada 12v - 55 AH", category: "Baterías", price: 566423, description: "", specs: [], image: "/kokyimg2/bat16.jpeg" },
+  { id: 40, name: "Batería sellada 12v - 65 AH", category: "Baterías", price: 607474, description: "", specs: [], image: "/kokyimg2/bat17.jpeg" },
+  { id: 41, name: "Batería sellada 12v - 80 AH", category: "Baterías", price: 716921, description: "", specs: [], image: "/kokyimg2/bat18.jpeg" },
+  { id: 42, name: "Batería sellada 12v - 90 AH", category: "Baterías", price: 792550, description: "", specs: [], image: "/kokyimg2/bat19.jpeg" },
+  { id: 43, name: "Batería sellada 12v - 100 AH", category: "Baterías", price: 819664, description: "", specs: [], image: "/kokyimg2/bat20.jpeg" },
+  { id: 44, name: "Batería sellada 12v - 120 AH", category: "Baterías", price: 981920, description: "", specs: [], image: "/kokyimg2/bat21.jpeg" },
   { id: 45, name: "Batería sellada 12v -150 AH", category: "Baterías", price: 1190362, description: "", specs: [], image: "/kokyimg2/bat22.jpeg" },
-  { id: 46, name: "Batería sellada 12V - 200 AH", category: "Baterías", price: 1573.572, description: "", specs: [], image: "/kokyimg2/bat23.jpeg" },
-  { id: 47, name: "Batería kaise ", category: "Baterías", price: 78.302, description: "", specs: [], image: "/kokyimg2/bat24.jpeg" },
-  { id: 48, name: "Batería kaise", category: "Baterías", price: 56.644, description: "", specs: [], image: "/kokyimg2/bat25.jpeg" },
-  { id: 49, name: "Batería kaise ", category: "Baterías", price: 114.062, description: "", specs: [], image: "/kokyimg2/bat26.jpeg" },
-  { id: 50, name: "Cabina fenix 8 ", category: "Audio", price: 594.063, description: "", specs: [], image: "/kokyimg2/aud1.jpeg" },
-  { id: 51, name: "Cabina fenix 10", category: "Audio", price: 656.501, description: "", specs: [], image: "/kokyimg2/aud2.jpeg" },
-  { id: 52, name: "Cabina recargable 8", category: "Audio", price: 422.626, description: "", specs: [], image: "/kokyimg2/aud3.jpeg" },
+  { id: 46, name: "Batería sellada 12V - 200 AH", category: "Baterías", price: 1573572, description: "", specs: [], image: "/kokyimg2/bat23.jpeg" },
+  { id: 47, name: "Batería kaise ", category: "Baterías", price: 78302, description: "", specs: [], image: "/kokyimg2/bat24.jpeg" },
+  { id: 48, name: "Batería kaise", category: "Baterías", price: 56644, description: "", specs: [], image: "/kokyimg2/bat25.jpeg" },
+  { id: 49, name: "Batería kaise ", category: "Baterías", price: 114062, description: "", specs: [], image: "/kokyimg2/bat26.jpeg" },
+  { id: 50, name: "Cabina fenix 8 ", category: "Audio", price: 594063, description: "", specs: [], image: "/kokyimg2/aud1.jpeg" },
+  { id: 51, name: "Cabina fenix 10", category: "Audio", price: 656501, description: "", specs: [], image: "/kokyimg2/aud2.jpeg" },
+  { id: 52, name: "Cabina recargable 8", category: "Audio", price: 422626, description: "", specs: [], image: "/kokyimg2/aud3.jpeg" },
   { id: 53, name: "Cabina fenix 15", category: "Audio", price: 1189188, description: "", specs: [], image: "/kokyimg2/aud4.jpeg" },
   { id: 54, name: "Cabina wooden 10", category: "Audio", price: 1182750, description: "", specs: [], image: "/kokyimg2/aud5.jpeg" },
   { id: 55, name: "Cabina wooden 12", category: "Audio", price: 1364063, description: "", specs: [], image: "/kokyimg2/aud6.jpeg" },
   { id: 56, name: "Cabina activa 15", category: "Audio", price: 1094624, description: "", specs: [], image: "/kokyimg2/aud7.jpeg" },
-  { id: 57, name: "Regulador de voltaje 1200VA", category: "Reguladores", price: 76.124, description: "", specs: [], image: "/kokyimg2/reguladornuevo.jpeg" },
-  { id: 58, name: "Regulador de voltaje powest 2200", category: "Reguladores", price: 100.131, description: "", specs: [], image: "/kokyimg2/reguladornuevo1.jpeg" },
-  { id: 59, name: "Regulador powest nicomar PRO PC 1000 Va 8 tomas", category: "Reguladores", price: 59.185, description: "", specs: [], image: "/kokyimg2/reguladornuevo2.jpeg" },
+  { id: 57, name: "Regulador de voltaje 1200VA", category: "Reguladores", price: 76124, description: "", specs: [], image: "/kokyimg2/reguladornuevo.jpeg" },
+  { id: 58, name: "Regulador de voltaje powest 2200", category: "Reguladores", price: 100131, description: "", specs: [], image: "/kokyimg2/reguladornuevo1.jpeg" },
+  { id: 59, name: "Regulador powest nicomar PRO PC 1000 Va 8 tomas", category: "Reguladores", price: 59185, description: "", specs: [], image: "/kokyimg2/reguladornuevo2.jpeg" },
   { id: 60, name: "UPS Interactiva powest micronet 500-750 VA", category: "UPS Interactiva", price: 204551, description: "", specs: [], image: "/kokyimg2/nuevaups.jpeg" },
   { id: 61, name: "UPS Interactiva powest micronet 500-2000 vac", category: "UPS Interactiva", price: 164259, description: "", specs: [], image: "/kokyimg2/nuevaups2.jpeg" },
   { id: 62, name: "UPS Interactiva powest micronet 1000-2000 VA", category: "UPS Interactiva", price: 397616, description: "", specs: [], image: "/kokyimg2/nuevaups3.jpeg" },
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
 ];
 
 const CATEGORIES = [
@@ -255,7 +241,7 @@ export default function KokiSuministros() {
         </div>
       </header>
 
-      {/* Hero Section - MÁS LARGA Y GRANDE */}
+      {/* Hero Section */}
       <section className="relative h-[90vh] min-h-[700px] overflow-hidden bg-slate-900">
         {HERO_IMAGES.map((image, index) => (
           <div key={index} className={`absolute inset-0 transition-opacity duration-1000 ${index === currentHeroImage ? 'opacity-40' : 'opacity-0'}`}>
@@ -276,7 +262,7 @@ export default function KokiSuministros() {
               <a href="#productos" className="bg-yellow-400 hover:bg-yellow-300 text-slate-950 px-12 py-5 rounded-none brand-font text-2xl transition-all hover:scale-105 flex items-center group shadow-2xl">
                 Explorar Catálogo <ChevronRight className="ml-2 group-hover:translate-x-2 transition-transform" />
               </a>
-              <a href="https://wa.me/573001234567" className="border-2 border-white/40 hover:border-white text-white px-12 py-5 rounded-none brand-font text-2xl transition-all glass-card shadow-2xl">
+              <a href="https://wa.me/573163101769" target="_blank" rel="noopener noreferrer" className="border-2 border-white/40 hover:border-white text-white px-12 py-5 rounded-none brand-font text-2xl transition-all glass-card shadow-2xl">
                 Asesoría Técnica
               </a>
             </div>
@@ -308,7 +294,7 @@ export default function KokiSuministros() {
         </div>
       </section>
 
-      {/* Products Grid - OPTIMIZADO PARA IMÁGENES CON INFORMACIÓN */}
+      {/* Products Grid */}
       <section id="productos" className="py-20 bg-slate-50">
         <div className="container mx-auto px-4">
           <div className="flex items-end justify-between mb-12 border-l-4 border-yellow-400 pl-6">
@@ -321,8 +307,6 @@ export default function KokiSuministros() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
             {filteredProducts.map(product => (
               <div key={product.id} className="group bg-white border border-slate-200 hover:border-blue-500/50 transition-all duration-300 flex flex-col shadow-sm hover:shadow-2xl overflow-hidden">
-                
-                {/* CONTENEDOR DE IMAGEN: Aspecto 4/5 para mayor altura y sin padding para maximizar info */}
                 <div className="relative aspect-[4/5] overflow-hidden bg-white flex items-center justify-center">
                   <img 
                     src={product.image} 
@@ -336,16 +320,6 @@ export default function KokiSuministros() {
                 
                 <div className="p-6 flex flex-col flex-grow border-t border-slate-50">
                   <h4 className="brand-font text-xl text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">{product.name}</h4>
-                  <p className="text-sm text-slate-500 mb-4 line-clamp-2 leading-relaxed font-medium">{product.description}</p>
-                  
-                  <div className="flex flex-wrap gap-1.5 mb-6">
-                    {product.specs.slice(0, 3).map((spec, idx) => (
-                      <span key={idx} className="text-[10px] font-bold bg-blue-50 text-blue-700 px-2 py-1 rounded-sm uppercase border border-blue-100">
-                        {spec}
-                      </span>
-                    ))}
-                  </div>
-                  
                   <div className="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
                     <div>
                       <p className="text-[10px] text-slate-400 font-bold uppercase">Precio COP</p>
@@ -439,8 +413,22 @@ export default function KokiSuministros() {
                 Especialistas en infraestructura eléctrica crítica. Proveemos soluciones robustas para la industria colombiana con estándares internacionales.
               </p>
               <div className="flex space-x-4">
-                <a href="#" className="p-3 bg-white/5 hover:bg-blue-600 text-white transition-all rounded-none"><Instagram /></a>
-                <a href="#" className="p-3 bg-white/5 hover:bg-blue-600 text-white transition-all rounded-none"><Mail /></a>
+                {/* ENLACE DE INSTAGRAM ACTUALIZADO */}
+                <a 
+                  href="https://www.instagram.com/kokysuministro?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="p-3 bg-white/5 hover:bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-600 text-white transition-all rounded-none"
+                  title="Síguenos en Instagram"
+                >
+                  <Instagram />
+                </a>
+                <a 
+                  href="mailto:orveji12@gmaill.com" 
+                  className="p-3 bg-white/5 hover:bg-blue-600 text-white transition-all rounded-none"
+                >
+                  <Mail />
+                </a>
               </div>
             </div>
             
@@ -449,7 +437,7 @@ export default function KokiSuministros() {
               <ul className="space-y-4 font-semibold">
                 <li className="flex items-center space-x-3 hover:text-white transition cursor-pointer">
                   <Phone className="w-5 h-5 text-blue-500" />
-                  <span>+57 300 123 4567</span>
+                  <span>+57 316 310 1769</span>
                 </li>
                 <li className="flex items-center space-x-3 hover:text-white transition cursor-pointer">
                   <Mail className="w-5 h-5 text-blue-500" />
