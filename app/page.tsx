@@ -156,6 +156,10 @@ const HERO_IMAGES = [
 ];
 
 export default function KokiSuministros() {
+  const [aiOpen, setAiOpen] = useState(false);
+  const [messages, setMessages] = useState<{role:string, content:string}[]>([]);
+  const [input, setInput] = useState("");
+  const [loadingAI, setLoadingAI] = useState(false);
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState("Todo");
@@ -178,6 +182,56 @@ export default function KokiSuministros() {
       }
       return [...prev, { ...product, quantity: 1 }];
     });
+  };
+  const sendAIMessage = async () => {
+
+    if (!input.trim()) return;
+  
+    const userMessage = {
+      role: "user",
+      content: input
+    };
+  
+    setMessages(prev => [...prev, userMessage]);
+    setInput("");
+    setLoadingAI(true);
+  
+    try {
+  
+      const res = await fetch("/api/ai", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          message: userMessage.content   // 🔥 AQUÍ ESTÁ EL CAMBIO
+        })
+      });
+  
+      const data = await res.json();
+  
+      setMessages(prev => [
+        ...prev,
+        {
+          role: "assistant",
+          content: data.answer   // 🔥 Y AQUÍ
+        }
+      ]);
+  
+    } catch (error) {
+  
+      setMessages(prev => [
+        ...prev,
+        {
+          role: "assistant",
+          content: "Hubo un error al responder."
+        }
+      ]);
+  
+    }
+  
+    setLoadingAI(false);
+  
   };
 
   const updateQuantity = (id: number, delta: number) => {
@@ -449,8 +503,8 @@ export default function KokiSuministros() {
             <div className="space-y-6">
               <h4 className="brand-font text-xl text-white tracking-widest">Sede Central</h4>
               <p className="font-semibold leading-loose">
-                Zona Industrial Yumbo<br />
-                Cali, Valle del Cauca<br />
+                Zona Industrial En Antioquia<br />
+                Medellin, Antioquia<br />
                 Colombia
               </p>
             </div>
@@ -462,6 +516,89 @@ export default function KokiSuministros() {
           </div>
         </div>
       </footer>
+      {/* BOTÓN IA */}
+<button
+  onClick={() => setAiOpen(!aiOpen)}
+  className="
+  fixed bottom-6 right-6
+  w-16 h-16
+  rounded-full
+  bg-gradient-to-br from-blue-600 to-blue-800
+  hover:from-blue-500 hover:to-blue-700
+  text-white
+  shadow-2xl
+  flex items-center justify-center
+  transition-all duration-300
+  hover:scale-110
+  active:scale-95
+  z-[200]
+  group
+  "
+>
+
+{/* efecto glow */}
+<div className="absolute inset-0 rounded-full bg-blue-500/30 blur-xl opacity-0 group-hover:opacity-100 transition"></div>
+
+<span className="relative text-sm font-bold tracking-wider">
+  IA
+</span>
+
+</button>
+{/* CHAT IA */}
+{aiOpen && (
+  <div className="fixed bottom-24 right-6 w-96 h-[500px] bg-white border border-slate-200 shadow-2xl rounded-xl flex flex-col z-[200]">
+
+    {/* HEADER */}
+    <div className="bg-blue-700 text-white p-4 font-semibold rounded-t-xl">
+      Asistente KOKI
+    </div>
+
+    {/* MENSAJES */}
+    <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50">
+
+      {messages.map((m,i) => (
+        <div
+          key={i}
+          className={`p-3 rounded-lg text-sm max-w-[80%] ${
+            m.role === "user"
+              ? "ml-auto bg-blue-600 text-white"
+              : "bg-white border border-slate-200 text-slate-800"
+          }`}
+        >
+          {m.content}
+        </div>
+      ))}
+
+      {loadingAI && (
+        <div className="text-slate-400 text-sm">
+          Escribiendo...
+        </div>
+      )}
+
+    </div>
+
+    {/* INPUT */}
+    <div className="p-3 border-t flex gap-2">
+
+      <input
+        value={input}
+        onChange={(e)=>setInput(e.target.value)}
+        className="flex-1 border border-slate-300 rounded-md px-3 py-2 text-sm outline-none focus:border-blue-500"
+        placeholder="Pregunta sobre UPS, baterías..."
+      />
+
+      <button
+        onClick={sendAIMessage}
+        className="bg-blue-600 hover:bg-blue-700 text-white px-4 rounded-md text-sm font-semibold"
+      >
+        Enviar
+      </button>
+
+    </div>
+
+  </div>
+)}
     </div>
   );
+  
 }
